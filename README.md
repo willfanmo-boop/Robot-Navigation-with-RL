@@ -1,4 +1,4 @@
-# Warehouse Gridworld Q-Learning (Assignment 2)
+# Warehouse Gridworld Q-Learning
 
 This repository contains an implementation of **Reinforcement Learning** algorithms—specifically Q-Learning—applied to a custom **Warehouse Gridworld** environment. The primary objective of this assignment is to train an autonomous agent to navigate a warehouse, pick up packages, deliver them, and return to the dock while avoiding obstacles and optimizing its path.
 
